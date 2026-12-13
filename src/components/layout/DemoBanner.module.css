@@ -1,0 +1,17 @@
+.banner {
+  background: var(--c-night);
+  color: var(--c-on-night);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: center;
+  padding: 8px var(--gutter);
+}
+
+.sample {
+  border: 1px dashed var(--c-gold);
+  color: var(--c-gold);
+  border-radius: 999px;
+  padding: 0 8px;
+  font-weight: 600;
+  white-space: nowrap;
+}

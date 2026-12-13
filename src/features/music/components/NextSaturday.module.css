@@ -1,0 +1,59 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--c-ink);
+  background: var(--c-card);
+}
+
+.chip:hover {
+  border-color: var(--c-ink-soft);
+}
+
+.chip svg {
+  width: 18px;
+  height: 18px;
+  color: var(--c-green);
+  flex: none;
+}
+
+.dark {
+  color: var(--c-on-night);
+  background: var(--c-night-2);
+  border-color: var(--c-night-line);
+}
+
+.dark svg {
+  color: var(--c-gold);
+}
+
+.dot,
+.live {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c-green);
+  flex: none;
+}
+
+.dark .dot {
+  background: var(--c-gold);
+}
+
+.live {
+  background: var(--c-red);
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.35;
+  }
+}

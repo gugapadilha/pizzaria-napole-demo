@@ -1,0 +1,41 @@
+.wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  color: var(--c-red);
+}
+
+.main {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: -0.01em;
+}
+
+.sub {
+  font-family: var(--font-body);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  font-size: 0.6rem;
+  margin-top: 3px;
+  padding-left: 0.32em;
+  color: var(--c-green);
+}
+
+.light {
+  color: var(--c-on-night);
+}
+
+.light .sub {
+  color: var(--c-on-night-soft);
+}
+
+.large .main {
+  font-size: 2.3rem;
+}
+
+.large .sub {
+  font-size: 0.75rem;
+}

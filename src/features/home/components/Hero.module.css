@@ -1,0 +1,119 @@
+.hero {
+  padding-block: 0;
+}
+
+.grid {
+  display: grid;
+  /* the inset photo hangs var(--s-6) below the media block on phones */
+  gap: calc(var(--s-6) * 2);
+  padding-inline: 0;
+  padding-bottom: clamp(48px, 7vw, 96px);
+}
+
+.media {
+  position: relative;
+}
+
+.mainPhoto {
+  position: relative;
+  aspect-ratio: 4 / 4.4;
+  max-height: 64svh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--c-cream-2);
+}
+
+.insetPhoto {
+  position: absolute;
+  right: var(--gutter);
+  bottom: calc(-1 * var(--s-6));
+  width: 46%;
+  aspect-ratio: 490 / 372;
+  overflow: hidden;
+  border: 4px solid var(--c-cream);
+  border-radius: var(--radius);
+  background: var(--c-cream-2);
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-5);
+  padding-inline: var(--gutter);
+}
+
+.copy > :global(.kicker) {
+  margin-bottom: calc(-1 * var(--s-3));
+}
+
+.title {
+  font-size: var(--step-4);
+  max-width: 12ch;
+}
+
+.title em {
+  font-style: normal;
+  color: var(--c-red);
+}
+
+.lead {
+  font-size: var(--step-1);
+  color: var(--c-ink-soft);
+  max-width: 44ch;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  color: var(--c-ink-soft);
+  font-weight: 600;
+}
+
+.price strong {
+  font-family: var(--font-poster);
+  font-size: var(--step-3);
+  line-height: 1;
+  color: var(--c-ink);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(32px, 5vw, 80px);
+    padding-inline: var(--gutter);
+    padding-top: clamp(32px, 5vw, 72px);
+  }
+
+  .media {
+    order: 2;
+    padding-bottom: var(--s-7);
+  }
+
+  .mainPhoto {
+    aspect-ratio: 490 / 640;
+    max-height: 76svh;
+    border-radius: var(--radius-lg);
+  }
+
+  .insetPhoto {
+    right: auto;
+    left: calc(-1 * var(--s-7));
+    bottom: 0;
+    width: 54%;
+    border-width: 6px;
+  }
+
+  .copy {
+    padding-inline: 0;
+  }
+}
