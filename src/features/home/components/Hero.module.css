@@ -54,7 +54,7 @@
 
 .title em {
   font-style: normal;
-  color: var(--c-red);
+  color: var(--c-red-text);
 }
 
 .lead {

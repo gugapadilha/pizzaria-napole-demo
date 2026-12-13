@@ -35,9 +35,20 @@
 }
 
 .planHighlight {
+  position: relative;
+  overflow: hidden;
   background: var(--c-red);
   border-color: var(--c-red);
   color: #fff;
+}
+
+/* Flag stripe across the top of the highlighted plan. */
+.planHighlight::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 5px;
+  background: linear-gradient(90deg, #2f9a56 0 33.33%, var(--c-flag-white) 33.33% 66.66%, var(--c-red-strong) 66.66% 100%);
 }
 
 .planLabel {
@@ -127,18 +138,69 @@
   color: #eadfd2;
 }
 
+/* "Além das pizzas": basil green with an olive-and-basil line pattern,
+   a flag sash across the corner and a checked tablecloth edge. */
 .extras {
   aspect-ratio: auto;
   display: grid;
   align-content: center;
   gap: var(--s-4);
-  padding: var(--s-6) var(--s-5);
-  background: var(--c-green);
+  padding: var(--s-7) var(--s-5) calc(var(--s-6) + 18px);
+  background-color: var(--c-green);
+  background-image:
+    radial-gradient(120% 90% at 0% 0%, rgb(255 255 255 / 0.12), transparent 60%),
+    url("../assets/italia-pattern.svg"),
+    linear-gradient(160deg, #237a44 0%, #175a30 100%);
+  background-size: 100% 100%, 120px 120px, 100% 100%;
   color: #fff;
+}
+
+.extras::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  right: -58px;
+  width: 210px;
+  height: 30px;
+  transform: rotate(45deg);
+  background: linear-gradient(
+    180deg,
+    #2f9a56 0 33.33%,
+    var(--c-flag-white) 33.33% 66.66%,
+    var(--c-red) 66.66% 100%
+  );
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.25);
+}
+
+.extras::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 18px;
+  background-color: var(--c-flag-white);
+  background-image:
+    linear-gradient(90deg, rgb(179 20 28 / 0.6) 50%, transparent 50%),
+    linear-gradient(rgb(179 20 28 / 0.6) 50%, transparent 50%);
+  background-size: 18px 18px;
+}
+
+.extras > * {
+  position: relative;
+  z-index: 1;
+}
+
+.extras :global(.it-tag) {
+  margin-bottom: calc(-1 * var(--s-2));
+  color: rgb(255 255 255 / 0.85);
+}
+
+.extras :global(.it-tag)::before {
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.55);
 }
 
 .extras h3 {
   font-size: var(--step-2);
+  max-width: 11ch;
 }
 
 .extras ul {
@@ -152,7 +214,8 @@
 
 .extras li {
   padding: 6px 14px;
-  border: 1px solid rgb(255 255 255 / 0.45);
+  background: rgb(255 255 255 / 0.1);
+  border: 1px solid rgb(255 255 255 / 0.5);
   border-radius: 999px;
   font-weight: 600;
   text-transform: capitalize;

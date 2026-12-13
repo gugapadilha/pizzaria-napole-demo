@@ -5,6 +5,7 @@ import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { business } from "@/content/business";
 import { splitPrice } from "@/lib/format";
 import { links } from "@/lib/links";
+import { ItalianTag } from "@/components/ui/ItalianTag";
 
 import { combos, combosSource } from "../data";
 import styles from "./DeliveryCombos.module.css";
@@ -14,7 +15,10 @@ export function DeliveryCombos() {
     <section id="delivery" className={`section on-red ${styles.section}`} aria-labelledby="delivery-title">
       <div className="container">
         <header className={styles.head}>
-          <p className="kicker">Somente para delivery</p>
+          <p className="kicker">
+            <ItalianTag>Consegna a domicilio</ItalianTag>
+            Somente para delivery
+          </p>
           <h2 id="delivery-title" className={styles.title}>
             Combos para pedir em casa
           </h2>

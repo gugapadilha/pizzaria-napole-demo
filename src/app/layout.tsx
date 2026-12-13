@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import type { ReactNode } from "react";
 
 import { BASE_PATH, SITE_ORIGIN } from "@/lib/site-config";
+import { themeInitScript } from "@/lib/theme";
 
 import "./globals.css";
 
@@ -52,7 +53,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#b3141c",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#b3141c" },
+    { media: "(prefers-color-scheme: dark)", color: "#16110e" },
+  ],
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -60,7 +64,16 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="pt-BR" className={`${oswald.variable} ${playfair.variable} ${manrope.variable}`}>
+    // suppressHydrationWarning: the inline script sets data-theme before React loads.
+    <html
+      lang="pt-BR"
+      className={`${oswald.variable} ${playfair.variable} ${manrope.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        {/* Our own static string (lib/theme.ts), no user input. */}
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>{children}</body>
     </html>
   );

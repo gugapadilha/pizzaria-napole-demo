@@ -1,4 +1,5 @@
 import { business } from "@/content/business";
+import { ItalianTag } from "@/components/ui/ItalianTag";
 import { links } from "@/lib/links";
 
 import styles from "./SiteFooter.module.css";
@@ -9,9 +10,11 @@ const { street, district, cityLine } = business.address.value;
 export function SiteFooter() {
   return (
     <footer className={`${styles.footer} on-dark`}>
+      <div className="tricolore" aria-hidden="true" />
       <div className={`container ${styles.inner}`}>
         <div className={styles.brand}>
           <Wordmark size="lg" tone="light" />
+          <ItalianTag>Buon appetito!</ItalianTag>
           <p>
             {street}, {district}, {cityLine}
           </p>

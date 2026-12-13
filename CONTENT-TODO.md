@@ -20,6 +20,7 @@ goes away. Sources were read on 13 Dec 2026.
 | Kids pricing for the rodízio | Not shown | Not found |
 | Vector logo and which of the two marks is current | Header wordmark (text only) | Two different marks on the arts |
 | Original photos in higher resolution | All sections | Video stills, ~490 px wide |
+| Whether the house likes the Italian words over the sections | Every section (Benvenuti, Pizza a volontà, Non solo pizza…) | Decoration chosen for the demo, not from the house |
 
 Left out on purpose: the Digitotal "Sextou com pizza" giveaway (ended 11/12),
 and the "pizzas e esfihas" line from the Prefeitura listing (no current

@@ -2,6 +2,7 @@ import { Photo } from "@/components/ui/Photo";
 import { business } from "@/content/business";
 import { photos, type Photo as PhotoData } from "@/content/photos";
 import { splitPrice } from "@/lib/format";
+import { ItalianTag } from "@/components/ui/ItalianTag";
 
 import styles from "./Rodizio.module.css";
 
@@ -54,7 +55,10 @@ export function Rodizio() {
       <div className="container">
         <header className={styles.head}>
           <div>
-            <p className="kicker">O carro-chefe da casa</p>
+            <p className="kicker">
+              <ItalianTag>Pizza a volontà</ItalianTag>
+              O carro-chefe da casa
+            </p>
             <h2 id="rodizio-title" className={styles.title}>
               Rodízio de pizza
             </h2>
@@ -93,6 +97,7 @@ export function Rodizio() {
             </li>
           ))}
           <li className={`${styles.tile} ${styles.extras}`}>
+            <ItalianTag>Non solo pizza</ItalianTag>
             <h3>Além das pizzas</h3>
             <ul>
               {extras.map((item) => (

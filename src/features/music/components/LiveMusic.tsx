@@ -4,6 +4,7 @@ import { PhoneIcon } from "@/components/ui/icons";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { business } from "@/content/business";
 import { links } from "@/lib/links";
+import { ItalianTag } from "@/components/ui/ItalianTag";
 
 import styles from "./LiveMusic.module.css";
 import { NextSaturday } from "./NextSaturday";
@@ -16,7 +17,10 @@ export function LiveMusic() {
       <div className="gingham" aria-hidden="true" />
       <div className={`container section ${styles.grid}`}>
         <div className={styles.head}>
-          <p className="kicker">Todos os sábados</p>
+          <p className="kicker">
+            <ItalianTag>Musica dal vivo</ItalianTag>
+            Todos os sábados
+          </p>
           <h2 id="musica-title" className={styles.title}>
             Música ao vivo <span>com {artist}</span>
           </h2>

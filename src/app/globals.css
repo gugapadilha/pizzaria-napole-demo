@@ -9,7 +9,12 @@
   --c-ink-soft: #5e5047; /* on --c-cream: 7.2:1 */
   --c-red: #b3141c; /* white text on it: 6.9:1 */
   --c-red-strong: #8d0f15;
+  --c-red-text: #b3141c; /* red used as text or lines on the page background */
   --c-green: #1d6b3a; /* white text on it: 6.4:1 */
+  --c-green-text: #1d6b3a;
+  --c-flag-white: #f6f3ea;
+  --c-confirm: #7f4a00;
+  --c-confirm-line: #9a5b00;
   --c-gold: #f4a81d; /* only on --c-red or --c-night, large text */
   --c-night: #17110e;
   --c-night-2: #211915;
@@ -43,6 +48,27 @@
   --step-2: clamp(1.45rem, 1.25rem + 0.9vw, 1.95rem);
   --step-3: clamp(2rem, 1.55rem + 2vw, 3.2rem);
   --step-4: clamp(2.7rem, 1.8rem + 4.2vw, 5.4rem);
+
+  color-scheme: light;
+}
+
+/* Dark theme: the same cantina at night. Set on <html> by the inline script
+   in layout.tsx (saved choice, else the system setting) and by ThemeToggle. */
+:root[data-theme="dark"] {
+  --c-cream: #16110e;
+  --c-cream-2: #241b16;
+  --c-card: #1f1713;
+  --c-line: rgb(248 241 228 / 0.15);
+  --c-ink: #f4ece1;
+  --c-ink-soft: #c8b9a8; /* on --c-cream: 10:1 */
+  --c-red-text: #ff7d6e; /* on --c-cream: 7:1 */
+  --c-green-text: #7fd197;
+  --c-night: #0c0907;
+  --c-night-2: #1b1411;
+  --c-confirm: #f0bd6a;
+  --c-confirm-line: #f0bd6a;
+
+  color-scheme: dark;
 }
 
 @media (max-width: 899px) {
@@ -73,6 +99,7 @@ body {
   overflow-x: clip;
   padding-bottom: calc(var(--action-bar-h) + env(safe-area-inset-bottom, 0px));
   -webkit-font-smoothing: antialiased;
+  transition: background-color 200ms ease, color 200ms ease;
 }
 
 img {
@@ -102,7 +129,7 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid var(--c-green);
+  outline: 3px solid var(--c-green-text);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -127,7 +154,7 @@ a {
   font-family: var(--font-serif);
   font-style: italic;
   font-size: var(--step-1);
-  color: var(--c-red);
+  color: var(--c-red-text);
   margin-bottom: var(--s-3);
 }
 
@@ -231,8 +258,9 @@ a {
   border-color: var(--c-on-night);
 }
 
+/* Always light: it sits on the red delivery band in both themes. */
 .btn--light {
-  background: var(--c-cream);
+  background: #f8f1e4;
   color: var(--c-red-strong);
 }
 
@@ -251,9 +279,9 @@ a {
   align-items: center;
   gap: 6px;
   padding: 2px 10px;
-  border: 1px dashed #9a5b00;
+  border: 1px dashed var(--c-confirm-line);
   border-radius: 999px;
-  color: #7f4a00;
+  color: var(--c-confirm);
   font: 600 0.78rem/1.6 var(--font-body);
   text-transform: none;
   letter-spacing: normal;
@@ -293,6 +321,58 @@ a {
     linear-gradient(90deg, rgb(179 20 28 / 0.55) 50%, transparent 50%),
     linear-gradient(rgb(179 20 28 / 0.55) 50%, transparent 50%);
   background-size: 14px 14px;
+}
+
+/* Italian touches: the flag's green, white and red, kept small. */
+.tricolore {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--c-green) 0 33.33%,
+    var(--c-flag-white) 33.33% 66.66%,
+    var(--c-red) 66.66% 100%
+  );
+}
+
+/* A short Italian word over a section title, with a tiny flag in front. */
+.it-tag {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--s-2);
+  font-style: normal;
+  font: 700 0.72rem/1.2 var(--font-body);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--c-ink-soft);
+}
+
+.it-tag::before {
+  content: "";
+  flex: none;
+  width: 24px;
+  height: 10px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--c-green) 0 33.33%,
+    var(--c-flag-white) 33.33% 66.66%,
+    var(--c-red) 66.66% 100%
+  );
+  box-shadow: 0 0 0 1px var(--c-line);
+}
+
+.on-dark .it-tag {
+  color: var(--c-on-night-soft);
+}
+
+.on-red .it-tag {
+  color: #f7dcd8;
+}
+
+.on-red .it-tag::before {
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.5);
 }
 
 @media (prefers-reduced-motion: reduce) {

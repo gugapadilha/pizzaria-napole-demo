@@ -6,6 +6,7 @@ import { photos } from "@/content/photos";
 import { NextSaturday } from "@/features/music/components/NextSaturday";
 import { formatBRL } from "@/lib/format";
 import { links } from "@/lib/links";
+import { ItalianTag } from "@/components/ui/ItalianTag";
 
 import styles from "./Hero.module.css";
 
@@ -26,7 +27,10 @@ export function Hero() {
         </div>
 
         <div className={styles.copy}>
-          <p className="kicker">No Centro de Torres</p>
+          <p className="kicker">
+            <ItalianTag>Benvenuti</ItalianTag>
+            No Centro de Torres
+          </p>
           <h1 id="hero-title" className={styles.title}>
             Rodízio de pizza com <em>+{flavorCount} sabores</em>
           </h1>

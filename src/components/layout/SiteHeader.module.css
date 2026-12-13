@@ -3,14 +3,14 @@
   top: 0;
   z-index: 40;
   background: var(--c-cream);
-  border-bottom: 1px solid var(--c-line);
+  transition: background-color 200ms ease;
 }
 
 .inner {
   height: var(--header-h);
   display: flex;
   align-items: center;
-  gap: var(--s-5);
+  gap: var(--s-3);
 }
 
 .brand {
@@ -21,6 +21,7 @@
 
 .nav {
   display: none;
+  margin-right: var(--s-2);
 }
 
 .nav ul {

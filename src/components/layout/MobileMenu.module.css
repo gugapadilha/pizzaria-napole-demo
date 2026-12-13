@@ -22,7 +22,7 @@
 
 .panel {
   position: absolute;
-  inset: var(--header-h) 0 auto 0;
+  inset: calc(var(--header-h) + 4px) 0 auto 0;
   background: var(--c-cream);
   border-bottom: 1px solid var(--c-line);
   padding: var(--s-2) var(--gutter) var(--s-5);

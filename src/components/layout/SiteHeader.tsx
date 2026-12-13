@@ -4,6 +4,7 @@ import { PhoneIcon } from "@/components/ui/icons";
 import { MobileMenu } from "./MobileMenu";
 import { navItems } from "./nav-items";
 import styles from "./SiteHeader.module.css";
+import { ThemeToggle } from "./ThemeToggle";
 import { Wordmark } from "./Wordmark";
 
 export function SiteHeader() {
@@ -22,12 +23,14 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
+        <ThemeToggle />
         <a href={links.phone} className={`btn btn--primary ${styles.cta}`}>
           <PhoneIcon />
           Ligar e pedir
         </a>
         <MobileMenu />
       </div>
+      <div className="tricolore" aria-hidden="true" />
     </header>
   );
 }

@@ -4,6 +4,7 @@ import { PinIcon } from "@/components/ui/icons";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { business, mapEmbedUrl } from "@/content/business";
 import { links } from "@/lib/links";
+import { ItalianTag } from "@/components/ui/ItalianTag";
 
 import styles from "./Location.module.css";
 import { MapFacade } from "./MapFacade";
@@ -15,7 +16,10 @@ export function LocationSection() {
     <section id="visite" className="section" aria-labelledby="visite-title">
       <div className={`container ${styles.grid}`}>
         <div className={styles.info}>
-          <p className="kicker">Visite a casa</p>
+          <p className="kicker">
+            <ItalianTag>Vieni a trovarci</ItalianTag>
+            Visite a casa
+          </p>
           <h2 id="visite-title" className={styles.title}>
             Como chegar
           </h2>

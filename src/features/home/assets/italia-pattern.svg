@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none" stroke="#fff" stroke-opacity="0.16" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- olive branch -->
+  <path d="M16 94C33 80 51 63 76 38"/>
+  <ellipse cx="29" cy="80" rx="9" ry="3.4" transform="rotate(-62 29 80)"/>
+  <ellipse cx="38" cy="82" rx="9" ry="3.4" transform="rotate(18 38 82)"/>
+  <ellipse cx="47" cy="63" rx="9" ry="3.4" transform="rotate(-62 47 63)"/>
+  <ellipse cx="57" cy="65" rx="9" ry="3.4" transform="rotate(18 57 65)"/>
+  <ellipse cx="64" cy="45" rx="9" ry="3.4" transform="rotate(-62 64 45)"/>
+  <ellipse cx="80" cy="33" rx="8" ry="3.2" transform="rotate(-45 80 33)"/>
+  <circle cx="44" cy="74" r="3.4" fill="#fff" fill-opacity="0.12"/>
+  <circle cx="62" cy="57" r="3.4" fill="#fff" fill-opacity="0.12"/>
+  <!-- basil leaf -->
+  <path d="M86 108C89 96 100 90 110 91C108 102 98 109 86 108Z"/>
+  <path d="M86 108C94 102 101 97 110 91"/>
+  <!-- small dots -->
+  <circle cx="100" cy="16" r="1.4" fill="#fff" fill-opacity="0.16" stroke="none"/>
+  <circle cx="12" cy="20" r="1.4" fill="#fff" fill-opacity="0.16" stroke="none"/>
+</svg>

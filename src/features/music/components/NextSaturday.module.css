@@ -20,7 +20,7 @@
 .chip svg {
   width: 18px;
   height: 18px;
-  color: var(--c-green);
+  color: var(--c-green-text);
   flex: none;
 }
 

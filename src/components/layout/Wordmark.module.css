@@ -3,7 +3,7 @@
   flex-direction: column;
   align-items: center;
   line-height: 1;
-  color: var(--c-red);
+  color: var(--c-red-text);
 }
 
 .main {
@@ -21,7 +21,7 @@
   font-size: 0.6rem;
   margin-top: 3px;
   padding-left: 0.32em;
-  color: var(--c-green);
+  color: var(--c-green-text);
 }
 
 .light {

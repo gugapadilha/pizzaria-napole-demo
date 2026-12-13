@@ -44,7 +44,7 @@
 
 .inlineLink {
   color: var(--c-ink);
-  text-decoration-color: var(--c-red);
+  text-decoration-color: var(--c-red-text);
   text-underline-offset: 3px;
 }
 

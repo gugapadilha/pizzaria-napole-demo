@@ -1,5 +1,5 @@
 .footer {
-  padding-block: var(--s-8) var(--s-7);
+  padding-bottom: var(--s-7);
   background: var(--c-night);
   color: var(--c-on-night);
 }
@@ -7,6 +7,7 @@
 .inner {
   display: grid;
   gap: var(--s-6);
+  padding-top: var(--s-8);
 }
 
 .brand {

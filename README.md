@@ -20,6 +20,12 @@ through a rewrite in the Heroic Spirits project.
 - Self-hosted fonts (Oswald, Playfair Display, Manrope — SIL OFL) via `next/font/local`
 - Pre-optimised WebP photos in `public/img` (320–1080 px) served through a
   custom `next/image` loader, so no image optimisation service is needed
+- Light and dark themes: follows the system setting until the visitor picks
+  one with the moon/sun button in the header (saved in `localStorage` under
+  `napole-theme`; the inline script in `src/lib/theme.ts` sets it before paint)
+- Italian touches: flag stripes, the olive-and-basil pattern in
+  `src/features/home/assets/italia-pattern.svg` (drawn for this demo) and
+  short Italian words over each section (`ItalianTag`, decoration only)
 - No environment variables, no backend, no tracking
 
 ```
